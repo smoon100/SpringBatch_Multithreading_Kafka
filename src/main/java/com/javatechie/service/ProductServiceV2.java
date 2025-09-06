@@ -55,7 +55,7 @@ public class ProductServiceV2 {
                 .stream()
                 .map(
                         batch -> CompletableFuture.runAsync(() -> processProductIds(batch),executorService))
-                .collect(Collectors.toList());
+                .toList();
 
         //wait for all future to complete
         CompletableFuture.allOf(futures.toArray(new CompletableFuture[0])).join();
