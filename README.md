@@ -334,3 +334,5 @@ INSERT INTO Product (id, name, category, price, is_offer_applied, discount_perce
 (1299, 'JBL Flip 5 Bluetooth Speaker', 'Speakers', 119.99, 0, 0, 119.99),
 (1300, 'Sony SRS-XB43 Bluetooth Speaker', 'Speakers', 249.99, 0, 0, 249.99);
 ```
+#   S p r i n g B a t c h _ M u l t i t h r e a d i n g _ K a f k a  
+ 
